@@ -1,0 +1,7 @@
+{
+    "auth-server-url": "http://192.168.106.12:19090/auth",
+    "realm": "master",
+    "resource": "ise",
+    "public-client": "true",
+    "principal-attribute": "preferred_username"
+}
