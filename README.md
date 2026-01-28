@@ -1,1 +1,4 @@
-# egovframe_keycloak-master
+# egovframe_keycloak
+
+- home path   
+properties -> Web Project Settings - Context root
