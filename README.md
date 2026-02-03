@@ -28,4 +28,4 @@ eGovFrame 기반의 간단한 Spring MVC 샘플 프로젝트에 Keycloak(Spring 
 ---
 
 - home path
-properties -> Web Project Settings - Context root
+- properties -> Web Project Settings - Context root
